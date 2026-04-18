@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/map.css">
+    <title>home page</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo"><a href="Index.html">Metro <span>Mall</span></a></div>
+
+        <nav class="header__nav">
+            <a href="html/shops.html"> <img src="img/icon/shop.svg" alt="#" class="header__nav-icon"> Магазины</a>
+            <a href="html/news.html"> <img src="img/icon/bell.svg" alt="#" class="header__nav-icon"> Новости и Акции</a>
+            <a href="html/aboutUS.html"> <img src="img/icon/info.svg" alt="#" class="header__nav-icon"> О Нас</a>
+            <a href="html/profile.html"> <img src="img/icon/pursen.svg" alt="#" class="header__nav-icon"> Профиль</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="header__hero">
+            <h1>Добро пожаловать в<br>Metro Mall</h1>
+            <p>Ваш главный торговый центр, где есть всё необходимое в одном месте</p>
+        </section>
+
+        <section class="Map-block">
+
+            <h1 class="map-title">Карта торгового центра</h1>
+
+            <div class="mall-container">
+
+                <div class="mall-map">
+
+                    <div class="floor" id="floor-1">
+                        <div class="store clothing" data-name="Fashion Sale">Fashion Sale</div>
+                        <div class="store electronics" data-name="Tech World">Tech World</div>
+                        <div class="store food" data-name="Food Court">Food Court</div>
+
+                        <div class="store cosmetics" data-name="Beauty Salon">Beauty Salon</div>
+                        <div class="store furniture" data-name="Uniwood">Uniwood</div>
+                        <div class="store shoes" data-name="Shoe Haven">Shoe Haven</div>
+                        <div class="store accessories" data-name="Home Essentials">Home Essentials</div>
+                    </div>
+
+                    <div class="floor hidden" id="floor-2">
+                        <div class="store clothing" data-name="New Fashion">New Fashion</div>
+                        <div class="store fun" data-name="Kids Fun Club">Kids Fun Club</div>
+                        <div class="store electronics" data-name="Gadget Pro">Gadget Pro</div>
+                        <div class="store food" data-name="Pizza Point">Pizza Point</div>
+                    </div>
+
+                    <div class="floor hidden" id="floor-3">
+                        <div class="store furniture" data-name="Soft Home">Soft Home</div>
+                        <div class="store clothing" data-name="Urban Wear">Urban Wear</div>
+                        <div class="store shoes" data-name="Boots & More">Boots & More</div>
+                    </div>
+
+                    <div class="legend">
+                        <strong>Категории:</strong>
+                        <div class="legend__columns">
+                            <div class="legend_columns-column">
+                                <div><span class="color clothing"></span> Одежда</div>
+                                <div><span class="color electronics"></span> Электроника</div>
+                                <div><span class="color cosmetics"></span> Косметика</div>
+                                <div><span class="color shoes"></span> Обувь</div>
+                            </div>
+                            <div class="legend_columns-column">
+                                <div><span class="color food"></span> Еда</div>
+                                <div><span class="color accessories"></span> Аксессуары</div>
+                                <div><span class="color furniture"></span> Мебель</div>
+                                <div><span class="color fun"></span> Развлечения</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="mall-controls">
+
+                    <input type="text" id="storeSearch" placeholder="Search stores..." class="search">
+
+                    <div class="floors-title">Этаж</div>
+
+                    <button class="floor-btn" data-floor="3">3</button>
+                    <button class="floor-btn" data-floor="2">2</button>
+                    <button class="floor-btn active" data-floor="1">1</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer__columns">
+            <div class="footer__columns_left">
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Metro Mall</h3>
+
+                    <p class="footer__text">
+                        Ваш главный торговый центр<br>
+                        где есть всё необходимое<br>
+                        в одном месте
+                    </p>
+
+                    <div class="footer__socials">
+                        <img src="img/icon/f.svg" alt="#">
+                        <img src="img/icon/insta.svg" alt="#">
+                        <img src="img/icon/twiter.svg" alt="#">
+                    </div>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Быстрый переход</h3>
+
+                    <ul class="footer__list">
+                        <li class="footer__item"> <a href="html/shops.html">Магазины</a></li>
+                        <li class="footer__item"><a href="html/news.html">Новости и акции</a></li>
+                        <li class="footer__item"><a href="html/aboutUS.html">О нас</a></li>
+                        <li class="footer__item"><a href="html/profile.html">Профиль</a></li>
+                    </ul>
+                </div>
+
+
+            </div>
+
+            <div class="footer__column footer__column_right">
+                <h3 class="footer__title">Наши контакты</h3>
+
+                <div class="footer__contact">
+                    <img src="img/icon/place.svg" alt="#">
+                    <p class="footer__contact-text">
+                        123 Shopping Avenue,<br>
+                        Retail District, 10001
+                    </p>
+                </div>
+
+                <div class="footer__contact">
+                    <img src="img/icon/phone.svg" alt="#">
+                    <p class="footer__contact-text">7(555) 123-45-67</p>
+                </div>
+
+                <div class="footer__contact">
+                    <img src="img/icon/mail.svg" alt="#">
+                    <p class="footer__contact-text">info@metromall.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            © 2025 Metro Mall. Все права защищены.
+        </div>
+
+    </footer>
+
+    <script src="js/map.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+    <header style="padding:12px 20px; background:#fff; border-bottom:1px solid #eee;">
+        <a href="../Index.html">← Назад</a>
+        <h2 style="display:inline-block; margin-left:20px;">Админ панель</h2>
+    </header>
+
+    <main style="padding:20px;">
+        <div class="tabs">
+            <button class="tab active" data-table="users">Пользователи</button>
+            <button class="tab" data-table="subscriptions">Подписки</button>
+        </div>
+
+        <div id="controls" style="margin-top:12px;">
+            <button id="btnAdd">Добавить запись</button>
+        </div>
+
+        <div id="tableWrap" style="margin-top:18px;"></div>
+    </main>
+
+    <script src="../js/admin.js"></script>
+</body>
+
+</html>

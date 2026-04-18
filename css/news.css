@@ -1,0 +1,103 @@
+﻿
+.news-promos {
+    padding: 0 20px;
+}
+
+.np-title {
+    margin: 30px 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.np-tabs {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.np-tab {
+    background: #ffffff;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #8b8b8b;
+    border-bottom: 3px solid transparent;
+}
+
+.np-tab.active {
+    color: #0b63f6;
+    border-bottom: 3px solid #0b63f6;
+}
+
+/* ===== Карточки ===== */
+
+.np-cards {
+    max-width: 1200px;
+    margin: 0 auto 60px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.np-card {
+    background: transparent;
+}
+
+.np-card-img {
+    background: #e6e6e6;
+    height: 192px;
+    border-radius: 12px;
+}
+
+.np-card-info {
+    background: white;
+    height: 168px;
+    padding: 18px;
+    margin-top: 10px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.np-card-info h3 {
+    font-size: 17px;
+    margin: 0 0 6px 0;
+    font-weight: 600;
+}
+
+.np-card-info .store {
+    color: #0b63f6;
+    font-size: 14px;
+}
+
+.np-card-info .desc {
+    font-size: 14px;
+    color: #555;
+    margin: 6px 0;
+    line-height: 1.4;
+    flex-grow: 1;
+}
+
+.np-card-info .date {
+    font-size: 13px;
+    color: #777;
+}
+
+/* ===== Адаптив ===== */
+
+/* Планшеты */
+@media (max-width: 900px) {
+    .np-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Телефоны */
+@media (max-width: 600px) {
+    .np-cards {
+        grid-template-columns: 1fr;
+    }
+}

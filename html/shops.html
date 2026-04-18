@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/shops.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo"><a href="../Index.html">Metro <span>Mall</span></a></div>
+
+        <nav class="header__nav">
+            <a href="shops.html"><img src="../img/icon/shop.svg" class="header__nav-icon"> Магазины</a>
+            <a href="news.html"><img src="../img/icon/bell.svg" class="header__nav-icon"> Новости и Акции</a>
+            <a href="aboutUS.html"><img src="../img/icon/info.svg" class="header__nav-icon"> О Нас</a>
+            <a href="profile.html"><img src="../img/icon/pursen.svg" class="header__nav-icon"> Профиль</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+
+        <div class="container">
+            <h1 class="page-title">Наши магазины</h1>
+
+            <div class="filters">
+                <button class="filter active" data-category="all">Все</button>
+                <button class="filter" data-category="Одежда">Одежда</button>
+                <button class="filter">Обувь</button>
+                <button class="filter">Электроника</button>
+                <button class="filter">Еда</button>
+                <button class="filter">Косметика</button>
+                <button class="filter">Аксессуары</button>
+                <button class="filter">Мебель</button>
+                <button class="filter">Развлечения</button>
+            </div>
+
+            <div class="cards">
+                <div class="card">
+                    <div class="card-image"></div>
+                    <div class="card-info">
+                        <h3>Fashion Zone</h3>
+                        <div class="category">Одежда</div>
+                        <div class="details">
+                            <span>Floor 1</span>
+                            <span>450 sq m</span>
+                        </div>
+                        <p>Trendy clothing for all ages</p>
+                    </div>
+                </div>
+
+                <div class="card" data-category="Электроника">
+                    <div class="card-image"></div>
+                    <div class="card-info">
+                        <h3>Tech World</h3>
+                        <div class="category">Electronics</div>
+                        <div class="details">
+                            <span>Floor 1</span>
+                            <span>300 sq m</span>
+                        </div>
+                        <p>Latest electronics and gadgets</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image"></div>
+                    <div class="card-info">
+                        <h3>Food Court</h3>
+                        <div class="category">Food</div>
+                        <div class="details">
+                            <span>Floor 1</span>
+                            <span>600 sq m</span>
+                        </div>
+                        <p>Various dining options</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image"></div>
+                    <div class="card-info">
+                        <h3>Beauty Salon</h3>
+                        <div class="category">Beauty</div>
+                        <div class="details">
+                            <span>Floor 1</span>
+                            <span>150 sq m</span>
+                        </div>
+                        <p>Comprehensive beauty services</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image"></div>
+                    <div class="card-info">
+                        <h3>Fashion Zone</h3>
+                        <div class="category">Clothing</div>
+                        <div class="details">
+                            <span>Floor 1</span>
+                            <span>450 sq m</span>
+                        </div>
+                        <p>Trendy clothing for all ages</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer__columns">
+            <div class="footer__columns_left">
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Metro Mall</h3>
+
+                    <p class="footer__text">
+                        Ваш главный торговый центр<br>
+                        где есть всё необходимое<br>
+                        в одном месте
+                    </p>
+
+                    <div class="footer__socials">
+                        <img src="../img/icon/f.svg" alt="#">
+                        <img src="../img/icon/insta.svg" alt="#">
+                        <img src="../img/icon/twiter.svg" alt="#">
+                    </div>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Быстрый переход</h3>
+
+                    <ul class="footer__list">
+                        <li class="footer__item"> <a href="shops.html">Магазины</a></li>
+                        <li class="footer__item"><a href="news.html">Новости и акции</a></li>
+                        <li class="footer__item"><a href="aboutUS.html">О нас</a></li>
+                        <li class="footer__item"><a href="profile.html">Профиль</a></li>
+                    </ul>
+                </div>
+
+
+            </div>
+
+            <div class="footer__column footer__column_right">
+                <h3 class="footer__title">Наши контакты</h3>
+
+                <div class="footer__contact">
+                    <img src="../img/icon/place.svg" alt="#">
+                    <p class="footer__contact-text">
+                        123 Shopping Avenue,<br>
+                        Retail District, 10001
+                    </p>
+                </div>
+
+                <div class="footer__contact">
+                    <img src="../img/icon/phone.svg" alt="#">
+                    <p class="footer__contact-text">7(555) 123-45-67</p>
+                </div>
+
+                <div class="footer__contact">
+                    <img src="../img/icon/mail.svg" alt="#">
+                    <p class="footer__contact-text">info@metromall.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            © 2025 Metro Mall. Все права защищены.
+        </div>
+
+    </footer>
+
+    <script src="../js/shops.js"></script>
+</body>
+
+</html>

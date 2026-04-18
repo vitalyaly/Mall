@@ -1,0 +1,10 @@
+﻿body { font-family: Arial, sans-serif; background:#f7f9fc; color:#222; margin:0; }
+header { background:#fff; border-bottom:1px solid #eee; padding:12px 20px; }
+main { padding:20px; }
+.tabs { display:flex; gap:8px; }
+.tab { padding:8px 12px; border:1px solid #ddd; cursor:pointer; background:#fff; }
+.tab.active { background:#0a43d1; color:#fff; }
+table { width:100%; border-collapse:collapse; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.05); }
+table th, table td { padding:8px; border:1px solid #eee; text-align:left; }
+button { padding:6px 10px; border-radius:6px; cursor:pointer; }
+#controls { margin-bottom:12px; }

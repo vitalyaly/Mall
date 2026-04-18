@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo"><a href="../Index.html">Metro <span>Mall</span></a></div>
+
+        <nav class=" header__nav">
+            <a href="admin.html" id="adminPanelLink" style="display:block;">
+                Админ панель
+            </a>
+            <a href="shops.html"><img src="../img/icon/shop.svg" class="header__nav-icon"> Магазины</a>
+            <a href="news.html"><img src="../img/icon/bell.svg" class="header__nav-icon"> Новости и Акции</a>
+            <a href="aboutUS.html"><img src="../img/icon/info.svg" class="header__nav-icon"> О Нас</a>
+            <a href="profile.html"><img src="../img/icon/pursen.svg" class="header__nav-icon"> Профиль</a>
+        </nav>
+    </header>
+
+    <main class="page-content">
+
+        <div class="profile-header">
+            <div class="avatar"><img src="../img/icon/pursen.svg" class="avatar-photo"></div>
+            <div class="user-info">
+                <div class="user-name" id="userName">Загрузка...</div>
+                <div class="user-email" id="userEmail"></div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Мои подписки</h2>
+        <div class="section-sub">Магазины на которые вы подписаны</div>
+
+        <div class="subscriptions" id="subscriptionsList">
+
+        </div>
+
+        <h2 class="section-title" style="margin-top:60px;">Настройки аккаунта</h2>
+
+        <div class="settings">
+            <div class="sub-item">
+                <div class="store-name">Редактировать профиль</div>
+                <img src="../img/icon/pursen.svg" class="icon_grey">
+            </div>
+
+            <div class="sub-item">
+                <div class="store-name">Настройки уведомлений</div>
+                <img src="../img/icon/bell.svg" class="icon_grey">
+            </div>
+
+            <div class="sub-item" id="logoutBtn">
+                <div class="store-name">Выйти</div>
+                <img src="../img/icon/exit.svg" class="icon">
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Модальное окно регистрации/входа -->
+    <div id="authModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+
+            <div class="tabs">
+                <button id="tabLogin" class="tab active">Войти</button>
+                <button id="tabRegister" class="tab">Регистрация</button>
+            </div>
+
+            <div id="loginForm" class="form active">
+                <div class="form-row">
+                    <label for="loginEmail">Email</label>
+                    <input id="loginEmail" type="email" />
+                </div>
+                <div class="form-row">
+                    <label for="loginPassword">Пароль</label>
+                    <input id="loginPassword" type="password" />
+                </div>
+                <div class="form-row">
+                    <div class="g-recaptcha" data-sitekey="6Lcx-2wsAAAAAOq_oGYzpnMz0uNuk_IstbIuBSsM">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <button id="btnLogin" class="btn">Войти</button>
+                </div>
+                <div class="form-row">
+                    <div class="form-message" id="loginMessage"></div>
+                </div>
+            </div>
+
+            <div id="registerForm" class="form">
+                <div class="form-row">
+                    <label for="regName">Имя</label>
+                    <input id="regName" type="text" />
+                </div>
+                <div class="form-row">
+                    <label for="regEmail">Email</label>
+                    <input id="regEmail" type="email" />
+                </div>
+                <div class="form-row">
+                    <label for="regPassword">Пароль</label>
+                    <input id="regPassword" type="password" />
+                </div>
+                <div class="form-row">
+                    <button id="btnRegister" class="btn">Зарегистрироваться</button>
+                </div>
+                <div class="form-row">
+                    <div class="form-message" id="regMessage"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <footer class="footer">
+
+        <div class="footer__columns">
+            <div class="footer__columns_left">
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Metro Mall</h3>
+
+                    <p class="footer__text">
+                        Ваш главный торговый центр<br>
+                        где есть всё необходимое<br>
+                        в одном месте
+                    </p>
+
+                    <div class="footer__socials">
+                        <img src="../img/icon/f.svg" alt="#">
+                        <img src="../img/icon/insta.svg" alt="#">
+                        <img src="../img/icon/twiter.svg" alt="#">
+                    </div>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">Быстрый переход</h3>
+
+                    <ul class="footer__list">
+                        <li class="footer__item"> <a href="shops.html">Магазины</a></li>
+                        <li class="footer__item"><a href="news.html">Новости и акции</a></li>
+                        <li class="footer__item"><a href="aboutUS.html">О нас</a></li>
+                        <li class="footer__item"><a href="profile.html">Профиль</a></li>
+                    </ul>
+                </div>
+
+
+            </div>
+
+            <div class="footer__column footer__column_right">
+                <h3 class="footer__title">Наши контакты</h3>
+
+                <div class="footer__contact">
+                    <img src="../img/icon/place.svg" alt="#">
+                    <p class="footer__contact-text">
+                        123 Shopping Avenue,<br>
+                        Retail District, 10001
+                    </p>
+                </div>
+
+                <div class="footer__contact">
+                    <img src="../img/icon/phone.svg" alt="#">
+                    <p class="footer__contact-text">7(555) 123-45-67</p>
+                </div>
+
+                <div class="footer__contact">
+                    <img src="../img/icon/mail.svg" alt="#">
+                    <p class="footer__contact-text">info@metromall.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__copyright">
+            © 2025 Metro Mall. Все права защищены.
+        </div>
+
+    </footer>
+    <script src="../js/profile.js"></script>
+</body>
+
+</html>

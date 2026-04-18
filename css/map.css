@@ -1,0 +1,211 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+    margin: 0;
+}
+
+.map-title {
+    margin: 30px 0 25px 0;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+.mall-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.mall-map {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    width: 900px;
+    height: 600px;
+    position: relative;
+}
+
+.floor {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.store {
+    position: absolute;
+    padding: 10px;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#floor-1 .store:nth-child(1) { top: 20px; left: 30px; width: 200px; height: 80px; }
+#floor-1 .store:nth-child(2) { top: 20px; left: 229px; width: 200px; height: 80px; }
+#floor-1 .store:nth-child(3) { top: 20px; left: 427px; width: 243px; height: 80px; }
+#floor-1 .store:nth-child(4) { top: 99px; left: 510px; width: 160px; height: 182px; }
+#floor-1 .store:nth-child(5) { top: 140px; left: 30px; width: 200px; height: 180px; }
+#floor-1 .store:nth-child(6) { top: 320px; left: 30px; width: 200px; height: 120px; }
+#floor-1 .store:nth-child(7) { top: 320px; left: 270px; width: 400px; height: 120px; }
+
+.clothing { background: #1a73e8; }
+.electronics { background: #4285f4; }
+.food { background: #ff6f61; }
+.cosmetics { background: #ff80c0; }
+.shoes { background: #5d6dff; }
+.accessories { background: #3ad5c9; }
+.furniture { background: #cfcfcf; color: #333; }
+.fun { background: #34c759; }
+
+.highlight {
+    outline: 5px solid yellow;
+    z-index: 10;
+}
+
+.mall-controls {
+    width: 200px;
+}
+
+.search {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.floors-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+}
+
+.floor-btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.floor-btn.active {
+    background: #0a43d1;
+    color: white;
+}
+
+.legend {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+.legend__columns{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.color {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 4px;
+    margin-right: 6px;
+}
+
+
+@media (max-width: 1024px) {
+
+    .mall-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .mall-map {
+        width: 100%;
+        height: 520px;
+    }
+
+    .mall-controls {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .search {
+        width: 250px;
+    }
+
+    .floor-btn {
+        width: 70px;
+    }
+
+    .legend {
+        font-size: 13px;
+        padding: 12px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .map-title {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .mall-map {
+        width: 100%;
+        height: 420px;
+        padding: 10px;
+    }
+
+    .mall-controls {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search {
+        width: 90%;
+    }
+
+    .floor-btn {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    /* магазины уменьшить */
+    .store {
+        font-size: 10px;
+        padding: 6px;
+    }
+
+    /* легенда вниз и по центру */
+    .legend {
+        position: static;
+        margin-top: 20px;
+        width: 90%;
+    }
+
+    .legend__columns {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
